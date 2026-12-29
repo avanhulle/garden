@@ -6,7 +6,7 @@
 - Vormen maken en combineren, gaten uitsnijden, patronen en spiegels toepassen.
 - Randen afronden of afschuinen, onderdelen uithollen en schroefdraad toevoegen.
 - Bestaande bestanden importeren, waaronder STL, 3MF, OBJ en STEP.
-- Modellen exporteren als STL of 3MF voor een slicer, en als STEP om verder te werken in CAD-software. [Import- en exportinformatie](https://layerling.com/guide/files-and-saving.html)
+- Modellen exporteren als STL of 3MF voor een [[Slicers|slicer]], en als STEP om verder te werken in CAD-software. [Import- en exportinformatie](https://layerling.com/guide/files-and-saving.html)
 
 Het programma draait in een browser op Windows, Mac, Linux en mobiele apparaten. Je kunt het ook als browserapp installeren; na de eerste keer laden kan het offline werken. Ontwerpen worden in de browser bewaard, dus maak af en toe een backup of sla ze op als `.lyl`-bestand. [Veelgestelde vragen](https://layerling.com/guide/faq.html)
 

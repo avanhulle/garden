@@ -10,6 +10,6 @@ Het **printbed** (_build plate_) is het vlak waarop een [[FDM]]-printer de print
 
 ⚠️ Wrik een print niet los met een scherp mes: je beschadigt het bed en kunt je snijden. Laat eerst afkoelen.
 
-**Waarom warmte helpt:** de onderste lagen blijven warm en krimpen daardoor minder. Dat geeft minder spanning, dus de hoeken komen minder snel omhoog. Helpt dat niet genoeg, gebruik dan een **brim** in de slicer om het contactvlak te vergroten.
+**Waarom warmte helpt:** de onderste lagen blijven warm en krimpen daardoor minder. Dat geeft minder spanning, dus de hoeken komen minder snel omhoog. Helpt dat niet genoeg, gebruik dan een **brim** in de [[Slicers|slicer]] om het contactvlak te vergroten.
 
 ![[buildplate.png]]

@@ -21,7 +21,7 @@ Voor standaard [[PLA]]-printing voldoet een messing nozzle uitstekend. Voor abra
 - **Problemen:** verstopping en slijtage. Een _[[Cold pull]]_ helpt vaak bij een verstopping.
 
 # Tips
-⚠️ Verwissel de nozzle volgens de handleiding, meestal op temperatuur. Hou het **heater block** tegen, forceer niet (de draad breekt of beschadigt snel) en pas op voor brandwonden. Pas na een andere diameter ook het profiel in de slicer aan.
+⚠️ Verwissel de nozzle volgens de handleiding, meestal op temperatuur. Hou het **heater block** tegen, forceer niet (de draad breekt of beschadigt snel) en pas op voor brandwonden. Pas na een andere diameter ook het profiel in de [[Slicers|slicer]] aan.
 
 **Waarom een grotere nozzle sneller print:** er kan per seconde meer plastic door, met bredere lijnen en hogere lagen. De grens ligt dan bij de **max volumetric speed**: hoeveel mm³ per seconde je hotend kan smelten.
 

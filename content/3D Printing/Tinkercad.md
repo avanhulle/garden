@@ -2,6 +2,6 @@
 
 Je ontwerpt door vormen zoals blokken, cilinders en bollen op een werkvlak te zetten. Je kunt vormen **samenvoegen** of als **gat** gebruiken om materiaal weg te halen. Met uitlijnen en maatvoering maak je onderdelen op de juiste plek en afmeting.
 
-Als je klaar bent, exporteer je het model bijvoorbeeld als **[[STL]]** en open je dat bestand in een slicer om te printen. Tinkercad kan ook 3D-bestanden importeren en heeft functies voor elektronica en blokgebaseerd programmeren. [Autodesk-leermateriaal](https://www.tinkercad.com/learn)
+Als je klaar bent, exporteer je het model bijvoorbeeld als **[[STL]]** en open je dat bestand in een [[Slicers|slicer]] om te printen. Tinkercad kan ook 3D-bestanden importeren en heeft functies voor elektronica en blokgebaseerd programmeren. [Autodesk-leermateriaal](https://www.tinkercad.com/learn)
 
 **Goed om te weten:** het is makkelijk om mee te beginnen, maar voor complexe of heel precieze ontwerpen kan het beperkt worden. Dan kun je overstappen op bijvoorbeeld [[Fusion]], [[Onshape]] of [[FreeCAD]].

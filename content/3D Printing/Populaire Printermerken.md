@@ -16,4 +16,4 @@ Ook **Flashforge, Qidi, Sovol** en **Snapmaker** zijn het bekijken waard.
 
 Qua verkoop nam Bambu Lab in 2025 de koppositie over van Creality, met 37% van het segment onder $2.500, gevolgd door Creality, Elegoo en Anycubic. [tomshardware](https://www.tomshardware.com/uk/3d-printing/bambu-lab-overtakes-creality-as-the-worlds-top-selling-budget-3d-printer-brand)[all3dp](https://all3dp.com/4/beyond-bambu-lab-and-creality-inside-the-53-surge-in-budget-3d-printer-sales/)
 
-**Waarom het merk ertoe doet:** je koopt niet alleen een machine, maar een ecosysteem van [[slicer]], profielen, onderdelen en eventueel cloud. Bambu Lab werkt vrij vlot "out of the box", maar is meer gesloten. Prusa en veel Creality-modellen laten meer sleutelen toe, wat leerrijk is maar meer tijd kan vragen.
+**Waarom het merk ertoe doet:** je koopt niet alleen een machine, maar een ecosysteem van [[Slicers]], profielen, onderdelen en eventueel cloud. Bambu Lab werkt vrij vlot "out of the box", maar is meer gesloten. Prusa en veel Creality-modellen laten meer sleutelen toe, wat leerrijk is maar meer tijd kan vragen.

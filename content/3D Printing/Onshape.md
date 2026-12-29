@@ -8,6 +8,15 @@ Onshape is handig voor samenwerken: meerdere mensen kunnen tegelijk aan hetzelfd
 
 Voor hobbyprojecten en leren is Onshape Free een krachtige optie als je het prima vindt dat je ontwerpen openbaar zijn. Voor vertrouwelijke ontwerpen is een betaald plan nodig. De officiële [CAD Basics-cursus](https://learn.onshape.com/learn/learning-path/introduction-to-cad) is een goed startpunt.
 
+# Shortcuts
+| Shortcut   | gebruik                                                                                                              |
+| ---------- | -------------------------------------------------------------------------------------------------------------------- |
+| P          | plains tonen / verbergen                                                                                             |
+| N          | Normal view                                                                                                          |
+| Q          | Constructie lijn                                                                                                     |
+| F          | Fit view                                                                                                             |
+| Shift+1..7 | Standard views.<br><br>Shift+5 top view.<br><br>Shift+7: isometric view  <br>Gebruik niet de cijfers numeriek eiland |
+| ù+clik     | selectie verborgen delen (ipv tilde)<br><br>ù + klik voor elk deel dat je wilt selecteren                            |
+| Shift+N    | rename                                                                                                               |
 # Tutorials
-
 [Beginnersguide to Onshape - Branchus Creations](https://www.youtube.com/playlist?list=PLxfPY-Ebzlk1haE2MBPonpdyQX-KPj2Ki)

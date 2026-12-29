@@ -2,7 +2,7 @@
 
 - **Opbouw:** een ZIP-pakket met daarin vooral XML-bestanden. De geometrie is net als bij [[STL]] een mesh van driehoeken.
 - **Extra informatie:** eenheden, kleuren, materialen, meerdere objecten met hun positie op het bed en een voorbeeldafbeelding.
-- **Projectbestand:** slicers zoals PrusaSlicer, Bambu Studio en OrcaSlicer bewaren er ook printinstellingen en supports in.
+- **Projectbestand:** [[Slicers]]  PrusaSlicer, [[Bambu Studio]] en OrcaSlicer bewaren er ook printinstellingen en supports in.
 - **Voordelen:** kleiner dan [[STL]], geen verwarring over mm of inches en minder kans op fouten in de mesh.
 - **Beperking:** instellingen van de ene slicer worden niet altijd door een andere overgenomen. Om een ontwerp verder te bewerken is [[STEP]] beter.
 

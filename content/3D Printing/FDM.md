@@ -3,7 +3,7 @@ Een **FDM-printer** (_Fused Deposition Modeling_, ook FFF genoemd) smelt kunstst
 - **Onderdelen:** een [[Extruder]] die het filament aanvoert, een [[Hotend]] met [[Nozzle]], een (meestal verwarmd) printbed en stappenmotoren voor de X-, Y- en Z-as.
 - **Werkwijze:**
     1. Je maakt of downloadt een model ([[STL]], [[3MF]] of [[STEP]]).
-    2. De slicer zet het om in G-code.
+    2. De [[Slicers|slicer]] zet het om in G-code.
     3. De printer legt de lagen, die aan elkaar versmelten.
 - **Types:** _bed slinger_ (het bed beweegt heen en weer), **CoreXY** (de printkop beweegt in X en Y, sneller en stabieler) en _delta_.
 - **Typische waarden:** [[Nozzle]] van 0,4 mm en een laaghoogte van 0,1-0,3 mm.
