@@ -1,5 +1,5 @@
 # Wat
-De **nozzle** is het verwisselbare spuitmondje onderaan de [[hotend]] waar het gesmolten filament uit komt. Hij bepaalt mee de detailgraad en de printsnelheid.
+De **nozzle** is het verwisselbare spuitmondje onderaan de [[Hotend]] waar het gesmolten filament uit komt. Hij bepaalt mee de detailgraad en de printsnelheid.
 
 # Diameter
 - 0,2 mm nozzle: zeer fijne details, maar trage prints.
@@ -17,7 +17,7 @@ Voor standaard [[PLA]]-printing voldoet een messing nozzle uitstekend. Voor abra
 
 # Andere parameters
 - **Laaghoogte:** vuistregel is ongeveer 25-75 % van de diameter, dus 0,1-0,3 mm bij 0,4 mm.
-- **Draad en vorm:** onder meer **MK8**, **V6** en **Volcano**. Ze zijn niet allemaal uitwisselbaar, dus controleer wat jouw [[hotend]] nodig heeft.
+- **Draad en vorm:** onder meer **MK8**, **V6** en **Volcano**. Ze zijn niet allemaal uitwisselbaar, dus controleer wat jouw [[Hotend]] nodig heeft.
 - **Problemen:** verstopping en slijtage. Een _[[Cold pull]]_ helpt vaak bij een verstopping.
 
 # Tips

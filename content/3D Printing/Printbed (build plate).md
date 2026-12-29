@@ -5,7 +5,7 @@ Het **printbed** (_build plate_) is het vlak waarop een [[FDM]]-printer de print
 - **Textured PEI:** korrelige structuur, lost makkelijk na afkoelen en is geschikt voor [[PETG]].
 - **Glas:** heel vlak, maar vraagt soms lijmstift als hulp.
 - **Flex plate:** een magnetische, buigbare plaat waar je de print makkelijk vanaf wipt.
-- **Leveling:** de afstand tussen [[nozzle]] en bed moet overal kloppen, via _manual leveling_ of **Auto Bed Leveling (ABL)**. De **Z-offset** stelt de hoogte van de eerste laag fijn.
+- **Leveling:** de afstand tussen [[Nozzle]] en bed moet overal kloppen, via _manual leveling_ of **Auto Bed Leveling (ABL)**. De **Z-offset** stelt de hoogte van de eerste laag fijn.
 - **Onderhoud:** ontvet met **[[IPA (isopropyl alcohol)]]** (ongeveer 90 % of hoger) en raak het oppervlak zo weinig mogelijk aan. Warm water met afwasmiddel helpt bij hardnekkig vet.
 
 ⚠️ Wrik een print niet los met een scherp mes: je beschadigt het bed en kunt je snijden. Laat eerst afkoelen.

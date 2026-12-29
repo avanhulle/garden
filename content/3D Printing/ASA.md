@@ -1,6 +1,6 @@
 **ASA (acrylonitrile styrene acrylate)** is de weerbestendige variant van [[ABS]]. Het butadiene-rubber is vervangen door een acrylate-rubber, dat veel beter tegen zonlicht kan.
 
-- **Printinstellingen:** [[nozzle]] ongeveer 240-260 °C, bed 90-110 °C, weinig of geen part cooling en bij voorkeur een enclosure. De richtwaarden op de spoel gaan voor.
+- **Printinstellingen:** [[Nozzle]] ongeveer 240-260 °C, bed 90-110 °C, weinig of geen part cooling en bij voorkeur een enclosure. De richtwaarden op de spoel gaan voor.
 - **Voordelen:** UV- en weerbestendig, slagvast, bruikbaar tot ongeveer 90-100 °C en net als [[ABS]] glad te maken met acetone vapor.
 - **Nadelen:** warping (vaak iets minder dan [[ABS]]), geur, neemt wat vocht op en is meestal duurder dan [[ABS]].
 - **Toepassingen:** onderdelen voor buiten, zoals behuizingen van sensoren, tuinaccessoires en auto-onderdelen aan de buitenkant.

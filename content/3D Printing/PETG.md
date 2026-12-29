@@ -1,6 +1,6 @@
 **PETG (polyethylene terephthalate glycol-modified)** is een taaie thermoplast: PET waaraan glycol is toegevoegd om kristallisatie tegen te gaan. Bij 3D-printen zit het qua gebruiksgemak en sterkte tussen [[PLA]] en [[ABS]].
 
-- **Printinstellingen:** [[nozzle]] ongeveer 230-250 °C, bed 70-85 °C, weinig tot matige part cooling. De richtwaarden op de spoel gaan voor.
+- **Printinstellingen:** [[Nozzle]] ongeveer 230-250 °C, bed 70-85 °C, weinig tot matige part cooling. De richtwaarden op de spoel gaan voor.
 - **Voordelen:** sterk en slagvast, weinig warping, goed bestand tegen vocht en veel chemicaliën, bruikbaar tot ongeveer 70-80 °C.
 - **Nadelen:** gevoelig voor stringing, neemt vocht op uit de lucht (droog bewaren) en krast vrij makkelijk.
 - **Toepassingen:** functionele onderdelen, houders en beugels, behuizingen, en beschut buitengebruik. Buiten PETG-filament kom je het ook tegen in flessen en verpakkingen.

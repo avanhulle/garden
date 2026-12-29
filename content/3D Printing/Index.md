@@ -1,6 +1,7 @@
 ---
 title: 3D Printing
 ---
+![[banner-3dprinting.png]]
 # 3D Printer
 - ## [[Printertype]]: [[FDM]] of [[Resin]]
 - ## [[Extruder]]

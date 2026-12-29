@@ -1,6 +1,6 @@
 **ABS (acrylonitrile butadiene styrene)** is een sterke, hittebestendige thermoplast uit olie, bekend van LEGO-stenen en behuizingen van apparaten.
 
-- **Printinstellingen:** [[nozzle]] ongeveer 230-260 °C, bed 90-110 °C, weinig of geen part cooling en bij voorkeur een gesloten printer (enclosure). De richtwaarden op de spoel gaan voor.
+- **Printinstellingen:** [[Nozzle]] ongeveer 230-260 °C, bed 90-110 °C, weinig of geen part cooling en bij voorkeur een gesloten printer (enclosure). De richtwaarden op de spoel gaan voor.
 - **Voordelen:** slagvast, bruikbaar tot ongeveer 90-100 °C, goed te schuren en te boren, en glad te maken met acetone vapor.
 - **Nadelen:** veel warping en kans op gescheurde lagen, sterke geur en slecht bestand tegen UV.
 - **Toepassingen:** behuizingen, auto-onderdelen in het interieur en functionele onderdelen die warm worden.
