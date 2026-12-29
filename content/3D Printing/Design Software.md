@@ -1,13 +1,14 @@
-
 # Snelle keuzehulp:
-- voor eenvoudige printbare onderdelen zijn **Tinkercad**, **Layerling** of **SimpCAD X** laagdrempelig.
-- Voor maatvaste onderdelen zijn **Fusion**, **Onshape** of **FreeCAD** geschikte vervolgstappen. 
-- Voor sculpting, animatie en organische modellen is **Blender** sterker. 
+- voor eenvoudige printbare onderdelen zijn **[[Tinkercad]]**, **[[Layerling]]** of **SimpCAD X** laagdrempelig.
+- Voor maatvaste onderdelen zijn **[[Fusion]]**, **[[Onshape]]** of **FreeCAD** geschikte vervolgstappen. 
+- Voor sculpting, animatie en organische modellen is **[[Blender]]** sterker. 
 - **3D Builder** is vooral relevant als je het al geïnstalleerd hebt, omdat Microsoft de ondersteuning heeft beëindigd.
 # Gebruiksgemak vs mogelijkheden
 ![[3d-software.png]]
 
+# Software keuze
 
+![Selecting a free 3D CAD option - 3D design for 3D printing - Youtube](https://www.youtube.com/watch?v=XHzOzxCQ7MU&list=PLGqRUdq5ULsONnjEEPeBxxStEsobDKAtV)
 # Overzicht
 
 | Software                                                                                  | Webversie, Windows, Mac of Linux                                 | Kostprijs hobbyist en professional                                                                                                                                                                                  | Doelpubliek                                                                     | Training                                                                                        |
