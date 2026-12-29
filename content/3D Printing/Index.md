@@ -10,12 +10,12 @@ title: 3D Printing
 - ## [[Printbed (build plate)]]
 - ## [[Aankoopcriteria]]
 - ## [[Populaire Printermerken]]
-# [[Filament]]
 
-
-
+# Filament
+- ## [[Filament]]
+- ## [[Waar filament kopen]]
 
 # Software
 [[3D bestandsformaten]]
-
-
+[[Design Software]]
+# [[Tips & Trick]]

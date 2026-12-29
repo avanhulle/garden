@@ -21,4 +21,4 @@ De waarden op de spoel gaan altijd voor.
 - [Filament Material Guide - Prusa](https://help.prusa3d.com/filament-material-guide)
 - [Filament Guide - Bambulab](https://bambulab.com/en-eu/filament/collections)
 # Overzicht
-![[3D-Filamenttypes.png]]
+![[filamenttypes.png]]
