@@ -1,0 +1,13 @@
+
+Bij het vergelijken van printers zijn de volgende eigenschappen essentieel:
+
+- Automatische bednivellering (auto-leveling)
+- Beschikbaarheid en kwaliteit van de software
+- Grootte van het [[Printbed (build plate)]]
+- Vooraf gemonteerd of zelfbouwpakket
+- Gebruiksgemak
+- Mogelijkheid tot meerkleurig printen
+- Printsnelheid versus printkwaliteit
+- Betrouwbaarheid en populariteit van het model
+
+Voor beginners is gebruiksgemak vaak belangrijker dan pure snelheid of uitbreidbaarheid. Een printer die automatisch kalibreert en weinig onderhoud vraagt, voorkomt veel frustraties.
