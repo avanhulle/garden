@@ -1,0 +1,7 @@
+- [[Printertype]]: [[FDM]] of [[Resin]]
+- [[Extruder]]
+- [[Hotend]]
+- [[Nozzle]]
+- [[Printbed (build plate)]]
+- [[Aankoopcriteria]]
+- [[Populaire Printermerken]]

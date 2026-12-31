@@ -155,6 +155,8 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: "📂"
     layout:
       position: left
       priority: 50
@@ -210,6 +212,8 @@ plugins:
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
     enabled: true
+    options:
+      rootName: "🏡"
     layout:
       position: beforeBody
       priority: 5
@@ -253,6 +257,7 @@ plugins:
         - description
         - tags
         - aliases
+        - topic
       excludedProperties: []
       hidePropertiesView: false
     order: 5

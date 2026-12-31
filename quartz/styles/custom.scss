@@ -8,3 +8,84 @@ h1, h2, h3, h4, h5, h6 {
 a {
   color: #037abacc;
 }
+
+.content-meta {
+  font-style: italic;
+  font-size: 0.8em;
+}
+
+.note-properties {
+  border: 1px solid var(--lightgray);
+  border-radius: 5px;
+  margin: 0.5rem 0 1rem;
+  font-size: 0.9rem;
+
+  .note-properties-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    list-style: none;          // verbergt het standaardpijltje
+    cursor: pointer;
+    font-weight: 600;
+
+    &::-webkit-details-marker { display: none; }
+    &::marker { content: ""; }
+  }
+
+  &[open] > .note-properties-header {
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  .collapse-indicator {
+    display: flex;
+
+    svg { width: 0.8em; height: 0.8em; }
+  }
+
+  &:not([open]) .collapse-indicator svg { transform: rotate(-90deg); }
+
+  .note-properties-title { margin: 0; }
+
+  .note-properties-count {
+    margin-left: auto;         // duwt het aantal naar rechts
+    color: var(--gray);
+    font-weight: 400;
+  }
+
+  .note-properties-row {
+    display: flex;
+    border-bottom: 1px solid var(--lightgray);
+
+    &:last-child { border-bottom: none; }
+  }
+
+  .note-properties-key,
+  .note-properties-value { padding: 0.35rem 0.8rem; }
+
+  .note-properties-key { flex: 0 0 35%; color: var(--gray); }
+}
+
+// pijltje binnen het kader houden
+.note-properties .note-properties-header .collapse-indicator {
+  position: static !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  inset: auto !important;
+}
+
+// extra kader bij selecteren (muisklik) verwijderen
+.note-properties .note-properties-header:focus:not(:focus-visible),
+.note-properties .note-properties-header:active {
+  outline: none !important;
+  box-shadow: none !important;
+  border-color: transparent transparent var(--lightgray) !important;
+}
+.center .markdown-preview-view,
+.center .markdown-preview-sizer {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: 0 !important;
+  max-width: 100% !important;
+}

@@ -1,0 +1,5 @@
+- [[3D bestandsformaten]]
+- [[Design Software]]
+	- [[3D Design tips]]
+- [[Slicers]]
+	- [[Bambu Studio]]
