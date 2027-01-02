@@ -7,7 +7,9 @@ tags:
 ref:
 author:
 ---
-**Bambu Studio** is de gratis [[Slicers|slicer]] van Bambu Lab: hij zet een 3D-model (STL, 3MF, STEP) om in instructies (G-code) die de printer laag per laag uitvoert. Hij draait op Windows, macOS en Linux, is open source en gebaseerd op PrusaSlicer.
+
+| ![[3d bambu.png]] | **Bambu Studio** is de gratis [[Slicers\|slicer]] van Bambu Lab: hij zet een 3D-model (STL, 3MF, STEP) om in instructies (G-code) die de printer laag per laag uitvoert. Hij draait op Windows, macOS en Linux, is open source en gebaseerd op PrusaSlicer. |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 ## Basisworkflow
 
 1. Kies je **Printer**, **Filament** en **Process** profiel (laagdikte en kwaliteit).

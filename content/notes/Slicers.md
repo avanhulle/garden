@@ -9,7 +9,13 @@ tags:
 ref:
 author:
 ---
-Een slicer zet een 3D-model om in **G-code**: de instructies die een [[FDM]]-printer uitvoert. De tabel hieronder bevat populaire slicers. Printerondersteuning hangt soms af van het exacte model en of er een passend profiel beschikbaar is.
+ 
+![[3d slicer.png]]
+Een slicer zet een 3D-model om in **[[G-code]]**: de instructies die een [[FDM]]-printer uitvoert.
+
+![[3d slicersoftware.png]]
+
+De tabel hieronder bevat populaire slicers. Printerondersteuning hangt soms af van het exacte model en of er een passend profiel beschikbaar is.
 
 | Naam van de slicer met link                                             | Uitleg                                                                                                                                                                                                                                                                                            |
 | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -24,4 +30,3 @@ Een slicer zet een 3D-model om in **G-code**: de instructies die een [[FDM]]-pri
 | [**Simplify3D**](https://www.simplify3d.com/)                           | **Betaald.** Veel controle over ondersteuning, printinstellingen en printerprofielen; daardoor vooral aantrekkelijk voor gevorderde gebruikers. De maker noemt ondersteuning voor een breed aanbod desktopprinters, waaronder Bambu Lab, Creality en Snapmaker. Versie 6.0 is recent uitgebracht. |
 
 Als startpunt zijn **Cura** en de slicer van je printermerk vaak het makkelijkst. **OrcaSlicer** en **PrusaSlicer** zijn populaire keuzes als je meer controle wilt. Controleer vóór gebruik altijd of het profiel bij jouw exacte printer en nozzle past. [Cura-profielen](https://ultimaker.com/software/ultimaker-cura/) · [PrusaSlicer](https://www.prusa3d.com/p/prusaslicer/) · [OrcaSlicer-ondersteuning](https://github.com/OrcaSlicer/OrcaSlicer)
-

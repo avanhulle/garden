@@ -3,3 +3,4 @@
 	- [[3D Design tips]]
 - [[Slicers]]
 	- [[Bambu Studio]]
+- [[G-code]]
